@@ -54,7 +54,7 @@ define Package/firewall4
 	+kmod-nft-core +kmod-nft-fib +kmod-tcp-bbr +kmod-nft-offload \
 	+kmod-nft-nat +kmod-nft-nat6 +kmod-nft-fullcone \
 	+nftables-json \
-	+ucode +ucode-mod-fs +ucode-mod-ubus +ucode-mod-uci
+	+ucode +ucode-mod-fs +ucode-mod-ubus +ucode-mod-uci +iptables +ip6tables +kmod-nft-socket +kmod-nft-tproxy
   EXTRA_DEPENDS:=ucode (>=2022.03.22)
   PROVIDES:=uci-firewall
 endef
